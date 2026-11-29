@@ -1,0 +1,17 @@
+{
+  "name": "Baptiste Cormorant — Ingénieur Logiciel (.NET / C#) & Élève-Ingénieur EPITA",
+  "short_name": "Baptiste Cormorant",
+  "description": "Portfolio et CV en ligne de Baptiste Cormorant : Ingénieur Logiciel chez Crédit Agricole CIB, élève-ingénieur EPITA, Directeur d'antenne Paris JECT, Auditeur CTI.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090E17",
+  "theme_color": "#0F766E",
+  "lang": "fr-FR",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

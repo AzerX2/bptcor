@@ -1,0 +1,38 @@
+# Baptiste Cormorant
+
+> Ingénieur Logiciel (.NET / C#) chez Crédit Agricole CIB et élève-ingénieur en informatique à l'EPITA (promotion 2027), basé à Paris / Île-de-France, France.
+
+Baptiste Cormorant combine une expertise technique en ingénierie logicielle et systèmes financiers (Back-Office Dérivés Non Linéaires, C# .NET 8, progiciel Orchestrade, Python, SQL, IA / RAG) avec une expérience concrète en pilotage de projets IT / AMOA (Direction générale du Trésor), direction d'équipe et développement commercial B2B (Junior-Entreprise JECT : équipe de 22 personnes, plus de 50 k€ de chiffre d'affaires généré), audit qualité national (Commission des titres d'ingénieur — CTI) et formation (BNEI).
+
+## Identité & Coordonnées
+- **Nom complet** : Baptiste Cormorant
+- **Rôle actuel** : Ingénieur Logiciel (.NET / C#) – Back-Office Dérivés Non Linéaires chez Crédit Agricole CIB (Montrouge)
+- **Formation principale** : Élève-ingénieur à l'EPITA (Paris / Lyon, 2021–2027, Diplôme d'Ingénieur en Informatique habilité CTI, Grade de Master)
+- **Localisation** : Le Kremlin-Bicêtre / Paris, Île-de-France, France (Permis B)
+- **Email** : bpt.cor@gmail.com
+- **Téléphone** : +33 6 69 17 90 42
+- **LinkedIn** : https://www.linkedin.com/in/baptiste-cormorant
+- **Site web** : https://azerx2.github.io/bptcor/
+- **CV PDF** : https://azerx2.github.io/bptcor/CV_Baptiste_Cormorant_Generique.pdf
+
+## Expériences professionnelles & responsabilités clés
+- **Crédit Agricole CIB (Montrouge, Sept. 2026 – Présent)** : Ingénieur Logiciel (.NET / C#) sur le Back-Office Dérivés Non Linéaires. Intégration sur la plateforme Orchestrade (traitement post-marché, cycle de vie des opérations, positions et valorisation), développement C#/.NET, automatisation en C# (génération de decks PowerPoint pour le suivi des PBI) et outils d'audit/conformité en VBA/Excel.
+- **JECT – Junior EPITA Conseil Technologies (Paris & Lyon, Sept. 2024 – Présent)** : Vice-Président des Relations Externes (Nov. 2026 – Présent), Directeur d'antenne Paris & Responsable Commercial/Projets (Janv. 2026 – Présent), précédemment Secrétaire Général (Sept. 2025 – Janv. 2026) et Chargé d'affaires à Lyon (Sept. 2024 – Août 2025). Création de l'antenne parisienne, recrutement et management de 22 chefs de projet et consultants, prospection B2B, plus de 50 k€ de chiffre d'affaires généré.
+- **Commission des titres d'ingénieur – CTI (France entière, Nov. 2025 – Présent)** : Expert Élève-Ingénieur (EEI) – Auditeur Qualité. Réalisation de 5 audits d'accréditation et d'évaluation d'écoles d'ingénieurs, entretiens avec les directions et co-rédaction des rapports d'audit.
+- **Direction générale du Trésor – French Treasury (Paris Bercy, Sept. 2025 – Août 2026)** : Assistant Chef de Projet Informatique (alternance). Coordination de 2 projets de modernisation d'outils internes (rédaction de PBI Agile, maquettage fonctionnel UX/UI, tests fonctionnels) et automatisation de reportings financiers via Power Query et VBA (temps de production divisé par deux).
+- **BNEI – Bureau National des Élèves Ingénieurs (France entière, Nov. 2024 – Janv. 2026)** : Formateur national. Animation de 10 journées de formation auprès de plus de 200 élèves-ingénieurs (gouvernance, gestion financière, événements responsables, prévention HVSS, leadership).
+- **EPITA (Lyon, Sept. 2024 – Août 2025)** : Assistant pédagogique auprès des étudiants de 2e année (encadrement et conception de TP).
+- **LOKRIS Infrastructure & Développement (Saint-Bonnet-de-Mure, Juin – Juil. 2023)** : Technicien informatique.
+
+## Compétences principales
+- **Développement & Outils** : C# (.NET 8), Python, SQL, C, Java, JavaScript, Excel (VBA, Power Query)
+- **Systèmes, DevOps & IA** : Orchestrade, Docker, Git, PostgreSQL, SQL Server, Linux, REST APIs, LangChain, RAG, Ollama
+- **Gestion, AMOA & RH** : Agile (Scrum / PBI), AMOA, cadrage des besoins, maquettage UX/UI, recrutement & conduite d'entretiens, négociation B2B, audit CTI
+- **Langues** : Français (maternelle), Anglais (courant C1, TOEIC 985/990), Espagnol (A2)
+- **Certifications** : TOEIC (985/990), SecNumacadémie (ANSSI), AI Skills, PSC1, Permis B
+
+## Formation & Distinctions
+- **EPITA** (Paris / Lyon, 2021–2027) : Diplôme d'Ingénieur en Informatique (Habilité CTI, Grade de Master)
+- **Sveučilište Algebra Bernays / Algebra University** (Zagreb, Croatie, Juillet 2026) : Programme International — Wireless Communications & Emerging Networks
+- **Lycée Privé Externat de La Trinité** (2018–2021) : Baccalauréat Mathématiques et Informatique
+- **Engagement & Art Oratoire** : Président du Club Onirique ; lauréat / distingué : Coupe de France de Débat, 3e Prix Éloquence Conseil de l'Europe, Prix DELAISI, Prix Parlement Européen, Débat ONU.
