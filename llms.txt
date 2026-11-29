@@ -12,8 +12,8 @@ Baptiste Cormorant combine une expertise technique en ingénierie logicielle et 
 - **Email** : bpt.cor@gmail.com
 - **Téléphone** : +33 6 69 17 90 42
 - **LinkedIn** : https://www.linkedin.com/in/baptiste-cormorant
-- **Site web** : https://azerx2.github.io/bptcor/
-- **CV PDF** : https://azerx2.github.io/bptcor/CV_Baptiste_Cormorant_Generique.pdf
+- **Site web** : https://bptcor.com/
+- **CV PDF** : https://bptcor.com/CV_Baptiste_Cormorant_Generique.pdf
 
 ## Expériences professionnelles & responsabilités clés
 - **Crédit Agricole CIB (Montrouge, Sept. 2026 – Présent)** : Ingénieur Logiciel (.NET / C#) sur le Back-Office Dérivés Non Linéaires. Intégration sur la plateforme Orchestrade (traitement post-marché, cycle de vie des opérations, positions et valorisation), développement C#/.NET, automatisation en C# (génération de decks PowerPoint pour le suivi des PBI) et outils d'audit/conformité en VBA/Excel.

@@ -20,4 +20,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://azerx2.github.io/bptcor/sitemap.xml
+Sitemap: https://bptcor.com/sitemap.xml
